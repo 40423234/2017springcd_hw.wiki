@@ -14,6 +14,10 @@ git push origin gh-pages
 
 密碼<pre>
 
+
+
+
+
 #Fossil推送指令
 
 <pre>mkdir bg8
