@@ -1,6 +1,6 @@
 #GitHub推送指令
 
-<pre>git clone 倉儲網址
+<pre><p>git clone 倉儲網址
 
 cd 資料夾名稱
 
@@ -12,7 +12,7 @@ git push origin gh-pages
 
 帳號
 
-密碼<pre>
+密碼<p><pre>
 
 
 
